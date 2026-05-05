@@ -1,0 +1,6 @@
+base\BaseTest.class
+tests\CartTest.class
+utils\DeviceFactory.class
+pages\ProductPage.class
+pages\CartPage.class
+pages\HomePage.class
